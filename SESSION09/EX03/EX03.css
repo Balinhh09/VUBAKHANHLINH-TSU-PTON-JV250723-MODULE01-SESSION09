@@ -1,0 +1,341 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: #FFFFFF;
+}
+
+.container {
+    width: 100%;
+    height: 100%;
+    background-color: #FFFFFF;
+}
+
+.head {
+    padding: 52px 135px 0 135px;
+    display: flex;
+    height: 50px;
+    width: 100%;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.left-head {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+
+.logo-head {
+    width: 35px;
+    height: 35px;
+}
+
+.head-title {
+    font-family: poppins;
+    color: #192122;
+}
+
+.between-head {
+    margin-left: 235px;
+}
+
+.navbar {
+    display: flex;
+    gap: 39px;
+    align-items: center;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #2F3A3B;
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.nav-link.active {
+    font-weight: 600;
+}
+
+.right-head {
+    margin-left: 177px;
+    display: flex;
+    gap: 24px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.sign-in {
+    text-decoration: none;
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 16px;
+    text-align: center;
+    color: #494949;
+}
+
+.sign-up {
+    width: 108px;
+    height: 48px;
+    border: 1px solid #1EBFC1;
+    border-radius: 6px;
+    background-color: transparent;
+    color: #1EBFC1;
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.content {
+    display: flex;
+}
+
+.left-content {
+    margin-right: 71px;
+    border: 1px solid transparent;
+    margin-top: 93px;
+    padding-left: 135px;
+}
+
+.intro {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 18px;
+}
+
+.face-sunglasses-icon {
+}
+
+.intro-text {
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 14px;
+    color:  #767E7E;
+}
+
+.content-title {
+    font-family: Poppins;
+    font-weight: 700;
+    font-size: 62px;
+    color: #0D1111;
+    line-height: 72px;
+    margin-bottom: 46px;
+}
+
+.description {
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 32px;
+    color: #9DA6A5;
+    margin-bottom: 52px;
+}
+
+.play-content {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.get-start {
+    width: 186px;
+    height: 68px;
+    border: 1px solid #1EBFC1;
+    border-radius: 14px;
+    background-color: #1EBFC1;
+    color: #FFFFFF;
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 100%;
+    text-align: center;
+}
+.play-icon {
+    width: 14px;
+    height: 18px;
+    border: 1px solid transparent;
+    border-radius: 50%;
+    padding: 22px 24px;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+    box-sizing: content-box;
+}
+
+.right-content {
+    height: 631px;
+    width: 576px;
+    position: relative;
+    width: 641px;
+}
+
+.content-image {
+    position: relative;
+    height: 631px;
+    width: 576px;
+}
+
+.course {
+    position: absolute;
+    width: 157px;
+    height: 75px;
+    background-color: #FFFFFF;
+    border-radius: 18px;
+    top: 149px;
+    left: -40px;
+}
+
+.box-course {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 27px;
+    margin-left: 25px;
+}
+
+.course-image {
+    display: flex;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    margin-right: 16px;
+}
+
+.book-1 {
+    position: absolute;
+}
+
+.book-2 {
+    position: absolute;
+    padding: 28px 4px 8px 4px;
+}
+
+.course-number {
+    width: 55px;
+    height: 30px;
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 10px;
+    color: #0D1111;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.schedule {
+    position: absolute;
+    width: 124px;
+    height: 132px;
+    border-radius: 24px;
+    background-color: #FFFFFF;
+    bottom: 46px;
+    left: -65px;
+}
+
+.box-schedule {
+    display: flex;
+    flex-direction: column;
+    margin-top: 16px;
+    align-items: center;
+    justify-content: center;
+}
+
+.schedule-title{
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 10px;
+    color: #0D1111;
+}
+
+.schedule-image {
+    width: 74px;
+    height: 6px;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    margin-top: 16px;
+}
+
+.schedule-1 {
+    margin-bottom: 12px;
+}
+
+.schedule-2 {
+    margin-bottom: 10px;
+}
+
+.schedule-3 {
+    margin-bottom: 16px;
+}
+
+.schedule-4 {
+    width: 26px;
+    height: 6px;
+}
+
+.active-student {
+    position: absolute;
+    width: 207px;
+    height: 90px;
+    border-radius: 24px;
+    background-color: #FFFFFF;
+    bottom: 41px;
+    right: 45px;
+}
+
+.box-student {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding-top: 17px;
+}
+
+.student {
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 10px;
+    margin-bottom: 8px;
+    color: #0D1111;
+}
+
+.group-student{
+    display: flex;
+    position: relative;
+    left: -55px;
+}
+
+.group-student img,
+.student-number {
+    width: 33px;
+    height: 33px;
+    position: absolute; 
+}
+
+.active-student-image-1 {
+    left: 0;
+}
+
+.active-student-image-2 {
+    left: 26px;
+}
+
+.active-student-image-3 {
+    left: 53px;
+}
+
+.active-student-image-4 {
+    left: 79px;
+}
+
+.student-number {
+    left: 106px;
+}
+
